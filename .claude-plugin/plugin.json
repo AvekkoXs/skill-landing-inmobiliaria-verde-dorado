@@ -1,0 +1,10 @@
+{
+  "name": "landing-inmobiliaria",
+  "version": "1.0.0",
+  "description": "Landing inmobiliaria premium en verde bosque, dorado y crema: convierte PDF y renders en una web para inversionistas, sin inventar datos.",
+  "author": { "name": "David Nieto", "url": "https://github.com/AvekkoXs" },
+  "homepage": "https://github.com/AvekkoXs/skill-landing-inmobiliaria-verde-dorado",
+  "repository": "https://github.com/AvekkoXs/skill-landing-inmobiliaria-verde-dorado",
+  "license": "MIT",
+  "keywords": ["landing", "inmobiliaria", "real-estate", "accesibilidad", "netlify"]
+}

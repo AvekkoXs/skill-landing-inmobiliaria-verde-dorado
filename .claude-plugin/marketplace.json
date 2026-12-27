@@ -1,0 +1,12 @@
+{
+  "name": "avekkoxs",
+  "owner": { "name": "David Nieto", "url": "https://github.com/AvekkoXs" },
+  "description": "Plugins de David Nieto para Claude Code",
+  "plugins": [
+    {
+      "name": "landing-inmobiliaria",
+      "source": "./",
+      "description": "Construye, audita y publica landings inmobiliarias para inversionistas a partir de PDF, láminas y renders."
+    }
+  ]
+}
