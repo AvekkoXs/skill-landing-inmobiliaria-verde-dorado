@@ -2,8 +2,6 @@
 
 Convierte los PDF y renders de un proyecto inmobiliario en una web elegante para inversionistas, con Claude Code. Verde bosque, dorado y crema, fotos protagonistas y cifras claras.
 
-**[Ver una web real creada con este proceso →](https://proyecto-berakah.netlify.app)** (prototipo del proyecto Berakah)
-
 **In English:** a Claude Code skill that turns real estate PDFs and renders into an elegant investor landing page in forest green, gold, and cream. Missing data is labeled "to be confirmed" instead of invented, and an automated audit checks contrast, cropped images, alt text, and overflow.
 
 ![Portada de ejemplo de un proyecto ficticio, en verde bosque, dorado y crema](ejemplo/captura.png)
