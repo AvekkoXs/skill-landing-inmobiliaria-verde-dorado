@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Altos del Guayacán — proyecto ficticio de ejemplo</title>
+<meta name="description" content="Ejemplo ficticio creado con la skill landing-inmobiliaria.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23263B1D'/%3E%3Cpath d='M3 9l5-5 5 5v4H3z' fill='%23D4BC6A'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&display=swap">
+<style>
+:root{--bosque:#263B1D;--oliva:#2F4521;--dorado:#D4BC6A;--crema:#F5F3EC;--arena:#EDEAE0;--carbon:#1E241E;--grafito:#4A5047;--madera:#7D5430;--linea:#D5D0BF;--lado:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--crema);color:var(--carbon);font:17px/1.6 Commissioner,"Segoe UI",sans-serif}
+h1,h2,h3{line-height:1.1;margin:0;font-weight:700;letter-spacing:-.015em}h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}p{margin:0}
+section,footer{padding:clamp(48px,7vw,88px) var(--lado)}
+.saltar{position:absolute;left:-999px}.saltar:focus{left:16px;top:16px;background:#fff;padding:10px;z-index:9}
+:focus-visible{outline:3px solid var(--madera);outline-offset:3px}.verde :focus-visible{outline-color:#fff}
+.verde{background:var(--bosque);color:#fff}.verde h1,.verde h2{color:var(--dorado)}
+.aviso{background:var(--dorado);color:var(--bosque);padding:8px var(--lado);font-size:.9rem;font-weight:600}
+.portada{display:grid;grid-template-columns:minmax(300px,5fr) 7fr;padding:0}
+.portada>div{padding:clamp(40px,6vw,88px) 32px clamp(40px,6vw,72px) var(--lado);display:grid;gap:18px;align-content:center;justify-items:start}
+h1{font-size:clamp(2.6rem,6.5vw,4.5rem);font-weight:760;line-height:.95;letter-spacing:-.022em}
+.portada img{display:block;width:100%;height:auto;align-self:end;border-top-left-radius:38% 46%}
+.btn{display:inline-block;padding:13px 24px;border-radius:4px;border:1px solid var(--dorado);background:var(--dorado);color:var(--bosque);font:inherit;font-weight:650;text-decoration:none;cursor:pointer;transition:filter 280ms}
+.btn:hover{filter:brightness(1.08)}.btn.borde{background:none;color:#fff;border-color:#9fae92}.fila{display:flex;flex-wrap:wrap;gap:12px}
+.cifras{background:var(--oliva);color:#fff;display:grid;grid-template-columns:repeat(3,1fr);padding:0 var(--lado)}
+.cifras div{padding:28px 24px}.cifras div:first-child{padding-left:0}.cifras div+div{border-left:1px solid #5c7050}
+.cifras strong{display:block;font-size:1.8rem;line-height:1.2}
+.pc{color:var(--madera);border-bottom:1px dotted currentColor}.verde .pc,.cifras .pc{color:var(--dorado)}
+.arena{background:var(--arena)}
+[role=tablist]{display:flex;flex-wrap:wrap;gap:6px;margin:28px 0 0;border-bottom:2px solid var(--bosque)}
+[role=tab]{font:inherit;font-weight:600;padding:12px 22px;border:0;border-radius:6px 6px 0 0;background:#dcd8c9;color:var(--bosque);cursor:pointer}
+[role=tab][aria-selected=true]{background:var(--bosque);color:var(--dorado)}
+.panel{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;padding-top:32px;align-items:start}.panel[hidden]{display:none}
+.panel img{width:100%;height:auto;display:block;border-radius:4px}
+dl{margin:16px 0 24px}dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--linea)}dd{margin:0;font-weight:650;text-align:right}dt{color:var(--grafito)}
+.contacto{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+form{background:var(--crema);color:var(--carbon);padding:28px;border-radius:6px;display:grid;gap:16px}
+label{font-weight:600;display:block}input,select{width:100%;font:inherit;padding:11px;border:1px solid #7b8274;border-radius:4px;background:#fff;color:inherit}
+.error{color:#9b2413;font-size:.92rem}form .nota{font-size:.92rem;color:var(--grafito)}form :focus-visible{outline-color:var(--madera)!important}
+footer{padding-block:32px;font-size:.92rem;color:var(--grafito)}
+@media(max-width:820px){.portada,.panel,.contacto,.cifras{grid-template-columns:1fr}.portada>div{padding-right:var(--lado)}.cifras div{padding:18px 0}.cifras div+div{border-left:0;border-top:1px solid #5c7050}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<p class="aviso">Proyecto ficticio: muestra el resultado de la skill. No existe ni está en venta.</p>
+<main id="contenido">
+<section class="portada verde">
+  <div>
+    <h1>Altos del Guayacán</h1>
+    <p>Casas y apartamentos entre árboles, en un proyecto inventado para este ejemplo.</p>
+    <div class="fila"><a class="btn" href="#tipologias">Explorar tipologías</a><a class="btn borde" href="#contacto">Quiero información</a></div>
+  </div>
+  <img src="casa.svg" width="900" height="600" alt="Ilustración de una casa de dos pisos con balcón, puerta de madera y dos árboles">
+</section>
+<section class="cifras" aria-label="Cifras clave">
+  <div>Unidades proyectadas<strong>180</strong>suma de 60 casas y 120 apartamentos</div>
+  <div>Zonas verdes<strong>3</strong>parques dentro del conjunto</div>
+  <div>Entrega<strong><span class="pc">Por confirmar</span></strong>según licencia</div>
+</section>
+<section id="tipologias">
+  <h2>Tipologías</h2>
+  <div role="tablist" aria-label="Tipologías">
+    <button role="tab" id="t1" aria-controls="p1" aria-selected="true">Casas</button>
+    <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Apartamentos</button>
+  </div>
+  <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1">
+    <img src="casa.svg" width="900" height="600" alt="Ilustración de la casa de dos pisos">
+    <div><h3>Casa de dos pisos</h3>
+      <dl><div><dt>Área construida</dt><dd>140 m²</dd></div><div><dt>Habitaciones</dt><dd>3</dd></div><div><dt>Parqueaderos</dt><dd>2</dd></div><div><dt>Precio</dt><dd><span class="pc">Por confirmar</span></dd></div></dl>
+      <a class="btn" href="#contacto" data-tipo="Casas">Pedir información</a></div>
+  </div>
+  <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+    <img src="torre.svg" width="900" height="600" alt="Ilustración de una torre de cinco pisos con balcones">
+    <div><h3>Apartamento</h3>
+      <dl><div><dt>Área construida</dt><dd>62 m²</dd></div><div><dt>Habitaciones</dt><dd>2</dd></div><div><dt>Parqueaderos</dt><dd>1</dd></div><div><dt>Precio</dt><dd><span class="pc">Por confirmar</span></dd></div></dl>
+      <a class="btn" href="#contacto" data-tipo="Apartamentos">Pedir información</a></div>
+  </div>
+</section>
+<section class="verde contacto" id="contacto">
+  <div><h2>Recibe información</h2><p style="margin-top:16px">Teléfono: <span class="pc">Por confirmar</span><br>Correo: <span class="pc">Por confirmar</span></p></div>
+  <form novalidate>
+    <div><label for="nombre">Nombre</label><input id="nombre" autocomplete="name" required aria-describedby="e-nombre"><p class="error" id="e-nombre"></p></div>
+    <div><label for="correo">Correo</label><input id="correo" type="email" autocomplete="email" required aria-describedby="e-correo"><p class="error" id="e-correo"></p></div>
+    <div><label for="tipo">Tipología de interés</label><select id="tipo"><option>Información general</option><option>Casas</option><option>Apartamentos</option></select></div>
+    <button class="btn">Probar formulario</button>
+    <p class="nota" role="status">Demostración: no envía ni guarda tus datos.</p>
+  </form>
+</section>
+</main>
+<footer>Las ilustraciones son de referencia y no constituyen oferta comercial. Política de privacidad: <span class="pc">Por confirmar</span></footer>
+<script>
+const tabs = [...document.querySelectorAll('[role=tab]')];
+const elegir = t => tabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; });
+tabs.forEach((t, i) => {
+  t.onclick = () => elegir(t);
+  t.onkeydown = e => { const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return; const n = tabs[(i + d + tabs.length) % tabs.length]; elegir(n); n.focus(); };
+});
+document.querySelectorAll('[data-tipo]').forEach(a => a.onclick = () => { document.getElementById('tipo').value = a.dataset.tipo; });
+document.querySelector('form').onsubmit = e => {
+  e.preventDefault();
+  const campos = [['nombre', 'Escribe tu nombre.'], ['correo', 'Escribe un correo válido, como nombre@correo.com.']].map(([id, msj]) => {
+    const c = document.getElementById(id), mal = !c.checkValidity();
+    c.setAttribute('aria-invalid', mal); document.getElementById('e-' + id).textContent = mal ? msj : ''; return mal && c;
+  }).filter(Boolean);
+  if (campos.length) campos[0].focus();
+  else document.querySelector('.nota').textContent = 'Formulario correcto. Es una demostración: no se envió ni se guardó nada.';
+};
+</script>
+</body>
+</html>

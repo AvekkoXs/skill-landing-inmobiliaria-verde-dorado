@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es"><meta charset="utf-8"><title>Errores a propósito</title>
+<style>
+body{margin:0;background:#fff;color:#111;font:16px sans-serif}
+.gris{color:#aaa}.alfa{color:rgba(0,0,0,.3)}.oklch{color:oklch(.85 .02 100)}
+.velo{background:rgba(0,0,0,.4);color:#fff}
+.foto{background:linear-gradient(#000,#fff);color:#fff}
+.bien{background:rgba(0,0,0,.9);color:#fff}
+.corte{width:200px;height:50px;object-fit:cover}.ancha{width:3000px;height:10px}
+</style>
+<p class="bien">contraste correcto</p>
+<p class="gris">gris claro</p>
+<p class="alfa">texto transparente</p>
+<p class="oklch">color oklch</p>
+<p class="velo">velo a medias</p>
+<p class="foto">sobre degradado</p>
+<img class="corte" alt="cuadrada" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'/%3E">
+<img src="no-existe.webp" alt="rota">
+<img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10'/%3E">
+<div class="ancha"></div>
+</html>
